@@ -12,5 +12,8 @@
     "@playwright/test": "^1.63.0",
     "@types/node": "^26.6.3",
     "dotenv": "^16.4.5"
+  },
+  "dependencies": {
+    "@muuktest/amikoo-playwright": "^2.4.0"
   }
 }

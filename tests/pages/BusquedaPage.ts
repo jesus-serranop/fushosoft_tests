@@ -1,4 +1,4 @@
-import { Page, expect } from '@playwright/test';
+import { Page, expect } from '@muuktest/amikoo-playwright/test';
 
 /**
  * Page Object for the Búsqueda (Search) module.
