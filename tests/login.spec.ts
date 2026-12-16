@@ -30,8 +30,9 @@ test.describe('Login', () => {
     await loginPage.loginAs(EMAIL, PASSWORD);
 
     // Expect the two main summary tabs to be visible
-    await expect(page.getByText(/juegos del día/i)).toBeVisible();
-    await expect(page.getByText(/jugadores suspendidos/i)).toBeVisible();
+    // Scope to the summary card labels: the same text also appears in accordion titles
+    await expect(page.locator('.card-label').filter({ hasText: /^Juegos del día$/ })).toBeVisible();
+    await expect(page.locator('.card-label').filter({ hasText: /^Jugadores suspendidos$/i })).toBeVisible();
   });
 
   test('invalid credentials show an error on Auth0', async ({ page }) => {
